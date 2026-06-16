@@ -1,0 +1,19 @@
+{
+  "name": "狼人杀法官记录",
+  "short_name": "狼人杀法官",
+  "description": "团建用狼人杀法官记录工具 · 离线可用",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f6f8",
+  "theme_color": "#172435",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

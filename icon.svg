@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#172435"/>
+  <circle cx="350" cy="168" r="96" fill="#fbbf24"/>
+  <circle cx="318" cy="150" r="96" fill="#172435"/>
+  <text x="256" y="392" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="240" font-weight="900" fill="#f1f5f9" text-anchor="middle">狼</text>
+</svg>
