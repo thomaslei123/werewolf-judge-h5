@@ -1,5 +1,5 @@
 /* Service Worker — 应用外壳缓存，首次联网打开后即可离线运行 */
-var CACHE = 'ww-judge-v1';
+var CACHE = 'ww-judge-v5';
 var ASSETS = [
   './',
   './index.html',
